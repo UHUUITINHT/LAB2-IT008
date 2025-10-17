@@ -1,0 +1,7 @@
+D:\IT008\LAB2\Bai5\bin\Debug\Bai5.exe.config
+D:\IT008\LAB2\Bai5\bin\Debug\Bai5.exe
+D:\IT008\LAB2\Bai5\bin\Debug\Bai5.pdb
+D:\IT008\LAB2\Bai5\obj\Debug\Bai5.csproj.AssemblyReference.cache
+D:\IT008\LAB2\Bai5\obj\Debug\Bai5.csproj.CoreCompileInputs.cache
+D:\IT008\LAB2\Bai5\obj\Debug\Bai5.exe
+D:\IT008\LAB2\Bai5\obj\Debug\Bai5.pdb
